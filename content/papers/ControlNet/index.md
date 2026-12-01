@@ -2,7 +2,7 @@
 title: 条件控制 ControlNet
 type: docs
 date: 2026-11-17
-lastmod: 2026-11-24
+lastmod: 2026-12-01
 weight: 6
 cover: controlnet-cover.png
 coverFit: contain

@@ -2,6 +2,7 @@
 title: 低秩微调 LoRA
 type: docs
 date: 2026-11-26
+lastmod: 2026-12-01
 weight: 150
 cover: lora-figure-1.svg
 coverFit: figure

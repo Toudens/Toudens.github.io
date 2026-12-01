@@ -2,7 +2,7 @@
 title: 潜空间扩散模型 LDM
 type: docs
 date: 2026-11-17
-lastmod: 2026-11-24
+lastmod: 2026-12-01
 weight: 5
 cover: LDM-fig3-architecture.png
 coverFit: contain

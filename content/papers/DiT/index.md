@@ -2,7 +2,7 @@
 title: 扩散 Transformer DiT
 type: docs
 date: 2026-11-17
-lastmod: 2026-11-24
+lastmod: 2026-12-01
 weight: 7
 cover: DiT-cover.png
 coverMobile: DiT-architecture.png

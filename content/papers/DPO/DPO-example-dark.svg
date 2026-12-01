@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="372" height="170" viewBox="0 0 372 170">
+  <rect x=".5" y=".5" width="371" height="169" rx="8" fill="#202020" stroke="#494949"/>
+  <path d="M20 47H352M20 117H352" fill="none" stroke="#494949"/>
+  <path d="M20 82H352" fill="none" stroke="#414141" stroke-dasharray="3 4"/>
+  <path d="M217 139h33m-6-5 6 5-6 5" fill="none" stroke="#ababab" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#d8d8d8" font-family="SimSun, 'Songti SC', serif" font-size="15">
+    <text x="22" y="33">相对参考模型</text>
+    <text x="187" y="33" text-anchor="middle">更新前</text>
+    <text x="284" y="33" text-anchor="middle">更新后</text>
+    <text x="22" y="70">获选回答 <tspan font-family="'Times New Roman', serif">A</tspan></text>
+    <text x="22" y="105">落选回答 <tspan font-family="'Times New Roman', serif">B</tspan></text>
+    <text x="22" y="145">比较选 <tspan font-family="'Times New Roman', serif">A</tspan> 的概率</text>
+  </g>
+  <g fill="#f0f0f0" font-family="'Times New Roman', serif" font-size="19" text-anchor="middle">
+    <text x="187" y="70">2</text><text x="284" y="70" font-weight="700">3</text>
+    <text x="187" y="105">1.5</text><text x="284" y="105">1.5</text>
+    <text x="187" y="145">4/7</text><text x="284" y="145" font-weight="700">2/3</text>
+  </g>
+</svg>

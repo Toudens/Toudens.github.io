@@ -34,15 +34,17 @@
       paper: Training Compute-Optimal Large Language Models
     - page: /papers/LLaMA
       paper: "LLaMA: Open and Efficient Foundation Language Models"
+    - page: /papers/FlashQLA
+      paper: "FlashQLA: Efficient Context Parallelism for Gated DeltaNet"
     - page: /papers/LoRA
       paper: "LoRA: Low-Rank Adaptation of Large Language Models"
-    - title: 指令微调与对齐 InstructGPT
-      paper: Training language models to follow instructions with human feedback
-    - title: 直接偏好优化 DPO
+    - page: /papers/InstructGPT
+      paper: Training Language Models to Follow Instructions with Human Feedback
+    - page: /papers/DPO
       paper: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
-    - title: 检索增强生成 RAG
+    - page: /papers/RAG
       paper: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
-    - title: 思维链 CoT
+    - page: /papers/CoT
       paper: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
-    - title: 推理强化学习 DeepSeek-R1
+    - page: /papers/DeepSeek-R1
       paper: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"

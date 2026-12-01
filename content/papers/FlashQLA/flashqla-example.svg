@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="372" height="185" viewBox="0 0 372 185">
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5.8" refY="3.5" orient="auto">
+      <path d="M1 1l4.8 2.5L1 6" fill="none" stroke="#666" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x=".5" y=".5" width="371" height="184" rx="8" fill="#fcfcfc" stroke="#d6d6d6"/>
+  <g fill="#f3f3f3" stroke="#d0d0d0">
+    <rect x="92" y="22" width="110" height="44" rx="4"/>
+    <rect x="235" y="22" width="110" height="44" rx="4"/>
+    <rect x="92" y="119" width="110" height="44" rx="4"/>
+    <rect x="235" y="119" width="110" height="44" rx="4"/>
+  </g>
+  <g fill="none" stroke="#666" stroke-width="1.2" marker-end="url(#arrow)">
+    <path d="M210 44h17"/>
+    <path d="M210 141h17"/>
+    <path d="M290 70v23H147v20" stroke-dasharray="3 3"/>
+  </g>
+  <g fill="#292929" font-family="SimSun, 'Songti SC', serif" font-size="14">
+    <text x="17" y="49">第一张卡</text>
+    <text x="17" y="146">第二张卡</text>
+    <text x="157" y="87" fill="#555">传递状态<tspan dx="5" font-family="'Times New Roman', serif">4</tspan></text>
+  </g>
+  <g fill="#222" font-family="'Times New Roman', serif" font-size="17" text-anchor="middle">
+    <text x="147" y="49">A: 0 → 2</text>
+    <text x="290" y="49">B: 2 → 4</text>
+    <text x="147" y="146">C: 4 → 6</text>
+    <text x="290" y="146">D: 6 → 5</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 207" role="img" aria-labelledby="title desc">
+  <title id="title">同题的四份解答</title>
+  <desc id="desc">对同一道题得到四份作答，结果分别为五、五、二、六，奖励分别为一、一、零、零，标准化后的优势分别为正一、正一、负一、负一。</desc>
+  <rect x="0.5" y="0.5" width="463" height="206" rx="8" fill="#fafafa" stroke="#d0d0d0"/>
+  <path d="M170 46h252 M296 35v11 M18 91h428 M18 125h428 M18 158h428" fill="none" stroke="#b4b4b4"/>
+  <rect x="252" y="10" width="88" height="27" rx="4" fill="#ededed" stroke="#d0d0d0"/>
+  <g fill="#525252" font-family="SimSun, 'Songti SC', serif" font-size="17">
+    <text x="296" y="29" text-anchor="middle" fill="#252525">同一道题</text>
+    <text x="21" y="79">抽取解答</text>
+    <text x="21" y="113">最终答案</text>
+    <text x="21" y="148">验算奖励</text>
+    <text x="21" y="183">组内优势</text>
+  </g>
+  <g fill="#252525" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20">
+  <path d="M170 46v17" stroke="#b4b4b4"/>
+  <text x="170" y="79" font-weight="700">A</text>
+  <text x="170" y="113">5</text>
+  <text x="170" y="148">1</text>
+  <rect x="145" y="164" width="50" height="27" rx="4" fill="#414141" stroke="#414141"/>
+  <text x="170" y="183" fill="#fff" font-weight="700">+1</text>
+  <path d="M254 46v17" stroke="#b4b4b4"/>
+  <text x="254" y="79" font-weight="700">B</text>
+  <text x="254" y="113">5</text>
+  <text x="254" y="148">1</text>
+  <rect x="229" y="164" width="50" height="27" rx="4" fill="#414141" stroke="#414141"/>
+  <text x="254" y="183" fill="#fff" font-weight="700">+1</text>
+  <path d="M338 46v17" stroke="#b4b4b4"/>
+  <text x="338" y="79" font-weight="700">C</text>
+  <text x="338" y="113">2</text>
+  <text x="338" y="148">0</text>
+  <rect x="313" y="164" width="50" height="27" rx="4" fill="#dcdcdc" stroke="#b4b4b4"/>
+  <text x="338" y="183" fill="#252525" font-weight="700">−1</text>
+  <path d="M422 46v17" stroke="#b4b4b4"/>
+  <text x="422" y="79" font-weight="700">D</text>
+  <text x="422" y="113">6</text>
+  <text x="422" y="148">0</text>
+  <rect x="397" y="164" width="50" height="27" rx="4" fill="#dcdcdc" stroke="#b4b4b4"/>
+  <text x="422" y="183" fill="#252525" font-weight="700">−1</text>
+  </g>
+</svg>

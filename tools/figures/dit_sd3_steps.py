@@ -131,8 +131,9 @@ def sd3(theme):
             ("生成",111,(start,mid,end),("0","0.5","1"))):
         plate.label(23,y+42,title,14)
         for i,(values,t) in enumerate(zip(frames,times)):
-            # Only the display clips to [-1,1]; computation uses unrounded values.
-            im=Image.frombytes("RGB",(SIDE,SIDE),bytes(round(127.5*(1+max(-1,min(1,v)))) for v in values))
+            # Clip and convert to grayscale for display, after the RGB computation.
+            pixels = bytes(round(127.5 * (1 + max(-1, min(1, v)))) for v in values)
+            im = Image.frombytes("RGB", (SIDE, SIDE), pixels).convert("L")
             x=58+119*i
             plate.im.paste(im.resize((75*S,75*S), Image.Resampling.NEAREST),(x*S,(y+2)*S))
             plate.label(x+37.5,y+95,"t = "+t,14)

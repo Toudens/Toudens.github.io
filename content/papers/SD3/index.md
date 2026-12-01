@@ -191,7 +191,7 @@ $$
 <figure class="ddpm-figure paper-diagram" style="--diagram-width:396px;">
   <a class="paper-diagram-light" href="./rectified-flow-frames.png"><img src="./rectified-flow-frames.png" alt="上排从固定噪声和一幅宽碗高杯图计算训练中间态；下排从新噪声更新两次，得到窄碗矮杯，碗仍在杯子左侧。" /></a>
   <a class="paper-diagram-dark" href="./rectified-flow-frames-dark.png"><img src="./rectified-flow-frames-dark.png" alt="上排从固定噪声和一幅宽碗高杯图计算训练中间态；下排从新噪声更新两次，得到窄碗矮杯，碗仍在杯子左侧。" /></a>
-  <figcaption>同一句描述下，训练插值与两步生成的对照（本文自绘）。这里直接在简笔图的像素上计算，便于看见变化；实际 SD3 更新的是潜网格。原理见<a href="https://arxiv.org/html/2403.03206v1#S2">原论文 §2</a>。</figcaption>
+  <figcaption>同一句描述下，训练插值与两步生成的对照（本文自绘，灰度显示）。这里直接在简笔图的像素上计算，便于看见变化；实际 SD3 更新的是潜网格。原理见<a href="https://arxiv.org/html/2403.03206v1#S2">原论文 §2</a>。</figcaption>
 </figure>
 
 上排的噪声和宽碗高杯都已给定，中间一格由两端按比例混合。下排则只给起始噪声，图中的简化模型把两种符合提示的构图当作候选。第一步时，网格里还没有图像信号，两种候选的权重各半。到 $t=0.5$，模型再比较：把每种候选按当前时刻的比例缩放后，哪一个与眼前状态的差更像一份较小的高斯噪声？这次起始噪声让窄碗矮杯的权重更高，第二步便主要沿着它对应的速度更新。同一句提示没有指定要重现上排的照片，因此两排可以得到不同的碗和杯。

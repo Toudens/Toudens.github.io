@@ -103,7 +103,7 @@ $$
 两端之差就是速度标签 $y-(1-\sigma_{\min})\epsilon$，中间状态则回到了上一节的高斯公式。这里最小化的平均平方位移是针对固定 $y$ 的两个条件高斯；生成时面对的是许多目标混在一起的情形。
 
 <figure class="ddpm-figure">
-  <a href="./FM-fig3-ot.png" aria-label="查看原论文 Figure 3 的彩色原图"><img src="./FM-fig3-ot.png" alt="从不同起点出发的条件轨迹呈直线，汇向同一个目标附近" style="max-width:235px;filter:grayscale(1);" /></a>
+  <a href="./FM-fig3-ot.png" aria-label="查看原论文 Figure 3 的彩色原图"><img src="./FM-fig3-ot.png" alt="从不同起点出发的条件轨迹呈直线，汇向同一个目标附近" style="max-width:235px;" /></a>
   <figcaption>最优传输条件轨迹；来源：原论文 Figure 3 右图，<a href="https://arxiv.org/html/2210.02747v2/figures/2d_traj/2d_traj_ot.png">arXiv 原始图文件</a></figcaption>
 </figure>
 

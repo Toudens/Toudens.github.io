@@ -12,6 +12,10 @@
 <link rel="stylesheet" href="{{ $navigationStyle.RelPermalink }}" integrity="{{ $navigationStyle.Data.Integrity }}" />
 {{ $articleAnchors := resources.Get "js/article-anchors.js" | minify | fingerprint }}
 <script src="{{ $articleAnchors.RelPermalink }}" integrity="{{ $articleAnchors.Data.Integrity }}" defer></script>
+{{ if hasPrefix .RelPermalink (relURL "mathtech/pytorch/") }}
+  {{ $pythonHighlight := resources.Get "js/python-highlight.js" | minify | fingerprint }}
+  <script src="{{ $pythonHighlight.RelPermalink }}" integrity="{{ $pythonHighlight.Data.Integrity }}" defer></script>
+{{ end }}
 {{ if or (eq .Params.articleStyle "ddpm") (.HasShortcode "article-summary") }}
   {{ $articleStyle := resources.Get "css/ddpm.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $articleStyle.RelPermalink }}" integrity="{{ $articleStyle.Data.Integrity }}" />

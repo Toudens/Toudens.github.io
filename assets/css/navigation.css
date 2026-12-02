@@ -9,6 +9,7 @@
   --site-line: #dedede;
   --site-hover: #f2f2f2;
   --site-selected: #eaeaea;
+  --site-code-comment: #4b5563;
   --site-sidebar-width: 292px;
   --site-shell-width: 1560px;
   --site-header-height: 64px;
@@ -27,7 +28,39 @@
   --site-line: #333;
   --site-hover: #242424;
   --site-selected: #303030;
+  --site-code-comment: #b3bfce;
 }
+.toudens-site .hextra-code-block .highlight .chroma :is(.c, .c1, .ch, .cm, .cp, .cpf, .cs) {
+  color: var(--site-code-comment);
+  font-style: normal;
+  font-weight: 500;
+}
+
+/* Use stronger token colors on the light code background. */
+html:not(.dark) .toudens-site .hextra-code-block .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .ow) { color: #6f2c91; }
+html:not(.dark) .toudens-site .hextra-code-block .chroma :is(.nb, .bp, .nc, .nf, .fm, .nn) { color: #005a9c; }
+html:not(.dark) .toudens-site .hextra-code-block .chroma :is(.m, .mb, .mf, .mh, .mi, .il, .mo) { color: #9a3412; }
+html:not(.dark) .toudens-site .hextra-code-block .chroma :is(.s, .sa, .sb, .sc, .dl, .sd, .s1, .s2, .se, .sh, .si, .sr, .ss, .sx) { color: #17613c; }
+
+html:not(.dark) .toudens-site .hextra-code-block pre.chroma:has(> code.language-python) {
+  background: #f3f5f7;
+  box-shadow: inset 0 0 0 1px #dce1e7;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+html:not(.dark) .toudens-site .hextra-code-block .chroma code.language-python .code-call {
+  color: #00519a;
+}
+
+@media (max-width: 480px) {
+  html:not(.dark) .toudens-site .hextra-code-block .chroma code.language-python .cl {
+    min-width: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
 .toudens-site { display: flex; flex-direction: column; width: 100%; max-width: var(--site-shell-width); height: 100dvh; overflow: hidden; margin-inline: auto; background: var(--site-canvas); color: var(--site-ink); }
 .toudens-site :focus-visible { outline-color: var(--site-ink); }
 .toudens-skip { position: fixed; left: 16px; top: -80px; z-index: 100; border: 1px solid var(--site-line); border-radius: 8px; padding: 8px 14px; background: var(--site-panel); }

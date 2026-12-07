@@ -19,4 +19,10 @@ weight: 1
   style="background: radial-gradient(ellipse at 50% 80%,rgba(0,0,0,0),hsla(0,0%,100%,0));"
 >}}
 
+{{< hextra/feature-card
+  title="Stanford CS336"
+  link="/mathtech/cs336/"
+  style="background: radial-gradient(ellipse at 50% 80%,rgba(0,0,0,0),hsla(0,0%,100%,0));"
+>}}
+
 </div>

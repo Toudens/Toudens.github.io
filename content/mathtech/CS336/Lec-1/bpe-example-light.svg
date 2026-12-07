@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="260" viewBox="0 0 1160 520" text-rendering="geometricPrecision" role="img" aria-labelledby="title">
+  <title id="title">BPE 编码新词 lowest 的逐步合并过程</title>
+  <style>
+    text { font-family: "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "STSong", "Songti SC", SimSun, serif; fill: #222222; }
+    .head { font-size: 28px; font-weight: 600; }
+    .step { font-size: 25px; }
+    .tok { font-size: 28px; text-anchor: middle; dominant-baseline: central; }
+    .muted { font-size: 24px; fill: #555555; }
+  </style>
+  <rect x="1" y="1" width="1158" height="518" rx="14" fill="#ffffff" stroke="#d6d6d6" stroke-width="2"/>
+  <rect x="28" y="26" width="1104" height="64" rx="8" fill="#f4f4f4"/>
+  <text x="50" y="67" class="head">编码未登录词 "lowest"</text>
+  <text x="1110" y="67" class="muted" text-anchor="end">按 merges 顺序逐轮合并</text>
+  <text x="42" y="169" class="step">初始字节</text>
+  <rect x="410" y="132" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="452.0" y="160" class="tok">l</text>
+  <rect x="508" y="132" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="550.0" y="160" class="tok">o</text>
+  <rect x="606" y="132" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="648.0" y="160" class="tok">w</text>
+  <rect x="704" y="132" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="746.0" y="160" class="tok">e</text>
+  <rect x="802" y="132" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="844.0" y="160" class="tok">s</text>
+  <rect x="900" y="132" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="942.0" y="160" class="tok">t</text>
+  <text x="1118" y="169" class="muted" text-anchor="end">6 tokens</text>
+  <line x1="28" y1="206" x2="1132" y2="206" stroke="#e4e4e4" stroke-width="1.5" stroke-dasharray="6,6"/>
+  <text x="42" y="263" class="step">规则 1：(l, o) → lo</text>
+  <rect x="410" y="226" width="182" height="56" rx="8" fill="#e8e8e8" stroke="#222222" stroke-width="2.6"/>
+  <text x="501.0" y="254" class="tok">lo</text>
+  <rect x="606" y="226" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="648.0" y="254" class="tok">w</text>
+  <rect x="704" y="226" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="746.0" y="254" class="tok">e</text>
+  <rect x="802" y="226" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="844.0" y="254" class="tok">s</text>
+  <rect x="900" y="226" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="942.0" y="254" class="tok">t</text>
+  <text x="1118" y="263" class="muted" text-anchor="end">5 tokens</text>
+  <line x1="28" y1="300" x2="1132" y2="300" stroke="#e4e4e4" stroke-width="1.5" stroke-dasharray="6,6"/>
+  <text x="42" y="357" class="step">规则 2：(lo, w) → low</text>
+  <rect x="410" y="320" width="280" height="56" rx="8" fill="#e8e8e8" stroke="#222222" stroke-width="2.6"/>
+  <text x="550.0" y="348" class="tok">low</text>
+  <rect x="704" y="320" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="746.0" y="348" class="tok">e</text>
+  <rect x="802" y="320" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="844.0" y="348" class="tok">s</text>
+  <rect x="900" y="320" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="942.0" y="348" class="tok">t</text>
+  <text x="1118" y="357" class="muted" text-anchor="end">4 tokens</text>
+  <line x1="28" y1="394" x2="1132" y2="394" stroke="#e4e4e4" stroke-width="1.5" stroke-dasharray="6,6"/>
+  <text x="42" y="451" class="step">规则 3：(low, e) → lowe</text>
+  <rect x="410" y="414" width="378" height="56" rx="8" fill="#e8e8e8" stroke="#222222" stroke-width="2.6"/>
+  <text x="599.0" y="442" class="tok">lowe</text>
+  <rect x="802" y="414" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="844.0" y="442" class="tok">s</text>
+  <rect x="900" y="414" width="84" height="56" rx="8" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.8"/>
+  <text x="942.0" y="442" class="tok">t</text>
+  <text x="1118" y="451" class="muted" text-anchor="end">3 tokens</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 1520 840" text-rendering="geometricPrecision" role="img" aria-labelledby="title">
+  <title id="title">NVIDIA H100 SXM Roofline 模型与三个算例对比</title>
+  <style>
+    text { font-family: "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "STSong", "Songti SC", SimSun, serif; fill: #222222; }
+    .title { font-size: 32px; font-weight: 600; }
+    .axis-label { font-size: 27px; }
+    .tick { font-size: 24px; }
+    .muted { font-size: 24px; fill: #555555; }
+    .ann { font-size: 25px; }
+  </style>
+  <rect x="1" y="1" width="1518" height="838" rx="16" fill="#ffffff" stroke="#d6d6d6" stroke-width="2"/>
+  <text x="812.0" y="66" class="title" text-anchor="middle">NVIDIA H100 SXM (bf16) Roofline 模型</text>
+  <rect x="184" y="112" width="871.8" height="592" fill="#f4f4f4" opacity="0.55"/>
+  <line x1="184.0" y1="112" x2="184.0" y2="704" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="184.0" y="742" class="tick" text-anchor="middle">0.1</text>
+  <line x1="435.2" y1="112" x2="435.2" y2="704" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="435.2" y="742" class="tick" text-anchor="middle">1</text>
+  <line x1="686.4" y1="112" x2="686.4" y2="704" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="686.4" y="742" class="tick" text-anchor="middle">10</text>
+  <line x1="937.6" y1="112" x2="937.6" y2="704" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="937.6" y="742" class="tick" text-anchor="middle">100</text>
+  <line x1="1188.8" y1="112" x2="1188.8" y2="704" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="1188.8" y="742" class="tick" text-anchor="middle">1000</text>
+  <line x1="1440.0" y1="112" x2="1440.0" y2="704" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="1440.0" y="742" class="tick" text-anchor="middle">10000</text>
+  <line x1="184" y1="704.0" x2="1440" y2="704.0" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="164" y="712.0" class="tick" text-anchor="end">0.1</text>
+  <line x1="184" y1="579.4" x2="1440" y2="579.4" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="164" y="587.4" class="tick" text-anchor="end">1</text>
+  <line x1="184" y1="454.7" x2="1440" y2="454.7" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="164" y="462.7" class="tick" text-anchor="end">10</text>
+  <line x1="184" y1="330.1" x2="1440" y2="330.1" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="164" y="338.1" class="tick" text-anchor="end">100</text>
+  <line x1="184" y1="205.5" x2="1440" y2="205.5" stroke="#e4e4e4" stroke-width="1.8"/>
+  <text x="164" y="213.5" class="tick" text-anchor="end">1000</text>
+  <rect x="184" y="112" width="1256" height="592" fill="none" stroke="#3a3a3a" stroke-width="2.4"/>
+  <line x1="1055.8" y1="206.0" x2="1055.8" y2="704" stroke="#787878" stroke-width="2.2" stroke-dasharray="10,8"/>
+  <text x="1029.8" y="680" class="muted" text-anchor="end">硬件拐点 295.4 FLOPs/Byte</text>
+  <text x="619.9" y="158" class="muted" text-anchor="middle">Memory-bound（受限显存带宽）</text>
+  <text x="1247.9" y="158" class="muted" text-anchor="middle">Compute-bound（受限计算峰值）</text>
+  <polyline points="184.0,638.6 1055.8,206.0 1440.0,206.0" fill="none" stroke="#222222" stroke-width="4.6"/>
+  <text x="670.8" y="354.1" class="ann" text-anchor="end">HBM 带宽斜坡 3.35 TB/s</text>
+  <text x="1027.8" y="216.0" class="ann" text-anchor="end">bf16 峰值 989.5 TFLOP/s</text>
+  <circle cx="1055.8" cy="206.0" r="9" fill="#ffffff" stroke="#222222" stroke-width="3.8"/>
+  <circle cx="284.0" cy="589.0" r="10" fill="#222222"/>
+  <text x="312.0" y="623.0" class="ann" text-anchor="start">ReLU (AI = 0.25)</text>
+  <circle cx="435.2" cy="513.9" r="10" fill="#222222"/>
+  <text x="465.2" y="525.9" class="ann" text-anchor="start">单条解码 B = 1 (AI = 1.0)</text>
+  <circle cx="1222.7" cy="206.0" r="10" fill="#222222"/>
+  <line x1="1222.7" y1="216.0" x2="1222.7" y2="250.0" stroke="#3a3a3a" stroke-width="2"/>
+  <text x="1247.9" y="284.0" class="ann" text-anchor="middle">批量训练 B = 4096 (AI = 1365)</text>
+  <text x="812.0" y="806" class="axis-label" text-anchor="middle">Arithmetic Intensity (FLOPs / Byte)</text>
+  <text x="54" y="408.0" class="axis-label" text-anchor="middle" transform="rotate(-90 54 408.0)">实际可达性能 (TFLOP/s)</text>
+</svg>

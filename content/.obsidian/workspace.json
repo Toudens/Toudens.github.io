@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hw4.md",
+                "file": "mathtech/CS336/Lec-2/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "hw4"
+              "title": "index"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "c569291f788890c9",
@@ -188,6 +187,13 @@
   },
   "active": "0453e28a1ef89566",
   "lastOpenFiles": [
+    "mathtech/infotheory/Ch-1/index.md",
+    "mathtech/CS336/Lec-2/index.md",
+    "mathtech/CS336/_index.md",
+    "mathtech/CS336/Lec-2",
+    "mathtech/CS336/Lec-1",
+    "hw4.md",
+    "mathtech/CS336",
     "papers/SD3/joint-attention.png",
     "papers/SD3/image-sources.json",
     "papers/SD3/architecture-fid-clip.jpg",
@@ -207,9 +213,7 @@
     "papers/RectifiedFlow",
     "papers/FlowMatching",
     "papers/DDIM/index.md",
-    "hw4.md",
     "papers/DDPM/index.md",
-    "papers/Transformer/transformer-attention.png",
     "papers/Transformer/index.md",
     "papers/Transformer",
     "papers/_index.md",
@@ -228,11 +232,6 @@
     "travel/nanchang/delicacies/index.md",
     "travel/nanchang/81/index.md",
     "travel/nanchang/art-museum/index.md",
-    "travel/hangzhou/liangzhu/index.md",
-    "travel/hangzhou/qiantang/index.md",
-    "travel/xi-an/Terracotta-Warriors",
-    "travel/xi-an/Shaanxi-Historical-Museum",
-    "travel/xi-an/Changan-Miscellany",
-    "travel/memento/rain"
+    "travel/xi-an/Terracotta-Warriors"
   ]
 }

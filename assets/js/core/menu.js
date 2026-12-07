@@ -47,6 +47,26 @@ document.addEventListener("DOMContentLoaded", () => {
     if (compact.matches && open && event.target.closest("a[href]")) close();
   });
 
+  // Accordion behavior: expanding one folder collapses its sibling folders.
+  sidebar.addEventListener("click", (event) => {
+    const toggle = event.target.closest(".toudens-tree .hextra-sidebar-collapsible-button");
+    if (!toggle) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const item = toggle.closest("li");
+    if (!item || !item.parentElement) return;
+    const willOpen = !item.classList.contains("open");
+    item.classList.toggle("open", willOpen);
+    toggle.setAttribute("aria-expanded", String(willOpen));
+    if (!willOpen) return;
+    for (const sibling of item.parentElement.children) {
+      if (sibling === item) continue;
+      sibling.classList.remove("open");
+      const siblingBtn = sibling.querySelector(":scope > .toudens-tree-row > .hextra-sidebar-collapsible-button");
+      if (siblingBtn) siblingBtn.setAttribute("aria-expanded", "false");
+    }
+  }, true);
+
   document.addEventListener("keydown", (event) => {
     if (!compact.matches || !open) return;
     if (event.key === "Escape") {

@@ -4,7 +4,7 @@
   {{ range .node.Pages.ByWeight }}
     {{ if or .Draft .Params.sidebar.exclude }}{{ continue }}{{ end }}
     {{ $active := eq .RelPermalink $current.RelPermalink }}
-    {{ $open := or $active (.IsAncestor $current) (and (eq $level 0) (eq .Section "mathtech")) }}
+    {{ $open := or $active (.IsAncestor $current) }}
     <li{{ if $open }} class="open"{{ end }}>
       <div class="toudens-tree-row">
         <a href="{{ .RelPermalink }}"{{ if $active }} class="hextra-sidebar-active-item" aria-current="page"{{ end }}>{{ .LinkTitle }}</a>

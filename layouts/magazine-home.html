@@ -7,7 +7,16 @@
     {{- end -}}
   {{- end -}}
   {{- $articles = sort $articles "Lastmod" "desc" -}}
-  {{- $featured := first 6 $articles -}}
+  {{- /* Newly added travel collections are section pages, so include them explicitly. */ -}}
+  {{- $featured := slice -}}
+  {{- range (slice "/travel/yangzhou" "/travel/zhenjiang" "/travel/snow") -}}
+    {{- with site.GetPage . -}}
+      {{- if not .Draft -}}{{- $featured = $featured | append . -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range first (sub 6 (len $featured)) $articles -}}
+    {{- $featured = $featured | append . -}}
+  {{- end -}}
 
   {{- /* The shared shell provides the persistent navigation. */ -}}
   <div class="hextra-max-page-width journal-home-layout">

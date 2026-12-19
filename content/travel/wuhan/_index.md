@@ -1,6 +1,6 @@
 ---
 title: 偷一偷在武汉
-weight: "4"
+weight: "5"
 cover: "https://toudens-images.s3.bitiful.net/wuhan/01.jpg?w=1200&q=100&fmt=webp"
 
 ---

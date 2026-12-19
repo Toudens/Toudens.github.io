@@ -43,6 +43,11 @@ weight: 3
     "image": "https://toudens-images.s3.bitiful.net/cloud/04.jpg?w=2400&q=100&fmt=webp"
   },
   {
+    "title": "想玩雪",
+    "link": "/travel/snow/",
+    "image": "https://toudens-images.s3.bitiful.net/snow/DSC00110.JPG?w=2400&q=100&fmt=webp"
+  },
+  {
     "title": "渭南",
     "link": "/travel/weinan/",
     "image": "https://toudens-images.s3.bitiful.net/huashan/01.jpg?w=2400&q=100&fmt=webp"
@@ -76,11 +81,6 @@ weight: 3
     "title": "镇江",
     "link": "/travel/zhenjiang/",
     "image": "https://toudens-images.s3.bitiful.net/zhenjiang/DSC01528.JPG?w=2400&q=100&fmt=webp"
-  },
-  {
-    "title": "想玩雪",
-    "link": "/travel/snow/",
-    "image": "https://toudens-images.s3.bitiful.net/snow/DSC00110.JPG?w=2400&q=100&fmt=webp"
   }
 ]
 {{< /travel-carousel >}}

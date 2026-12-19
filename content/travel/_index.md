@@ -17,8 +17,8 @@ weight: 3
   {"name": "舟山", "value": 1},
   {"name": "绍兴", "value": 1},
   {"name": "宁波", "value": 1},
-  {"name": "镇江", "value": 1},
-  {"name": "扬州", "value": 1},
+  {"name": "镇江", "value": 1, "url": "/travel/zhenjiang/"},
+  {"name": "扬州", "value": 1, "url": "/travel/yangzhou/"},
   {"name": "南京", "value": 1},
   {"name": "青岛", "value": 1},
   {"name": "大连", "value": 1},
@@ -66,6 +66,21 @@ weight: 3
     "title": "南昌",
     "link": "/travel/nanchang/",
     "image": "https://toudens-images.s3.bitiful.net/nanchang/art/0.jpg?w=2400&q=100&fmt=webp&no-wait=on"
+  },
+  {
+    "title": "扬州",
+    "link": "/travel/yangzhou/",
+    "image": "https://toudens-images.s3.bitiful.net/yangzhou/DSC01439.JPG?w=2400&q=100&fmt=webp"
+  },
+  {
+    "title": "镇江",
+    "link": "/travel/zhenjiang/",
+    "image": "https://toudens-images.s3.bitiful.net/zhenjiang/DSC01528.JPG?w=2400&q=100&fmt=webp"
+  },
+  {
+    "title": "想玩雪",
+    "link": "/travel/snow/",
+    "image": "https://toudens-images.s3.bitiful.net/snow/DSC00110.JPG?w=2400&q=100&fmt=webp"
   }
 ]
 {{< /travel-carousel >}}

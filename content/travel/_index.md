@@ -45,7 +45,7 @@ weight: 3
   {
     "title": "想玩雪",
     "link": "/travel/snow/",
-    "image": "https://toudens-images.s3.bitiful.net/snow/DSC00110.JPG?w=2400&q=100&fmt=webp"
+    "image": "https://toudens-images.s3.bitiful.net/snow/DSC00096.JPG?w=2400&q=100&fmt=webp"
   },
   {
     "title": "渭南",
